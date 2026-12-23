@@ -1,0 +1,8 @@
+{
+  "stems": {
+    "ambient": ["ambient.m4a", "ambient.ogg"],
+    "piano":   ["piano.m4a",   "piano.ogg"],
+    "strings": ["strings.m4a", "strings.ogg"]
+  },
+  "chimeHz": 880
+}

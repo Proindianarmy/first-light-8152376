@@ -1,0 +1,14 @@
+.pv{position:fixed;inset:0;background:#050609;color:#f3e7d5;font-family:'Inter Variable',system-ui,sans-serif;overflow:hidden}
+.pv-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.pv-title{position:absolute;top:max(18px,env(safe-area-inset-top));left:22px;display:flex;flex-direction:column;gap:2px;pointer-events:none}
+.pv-title b{font:600 13px/1 'Cormorant Garamond',serif;letter-spacing:.42em;color:#f4c875}
+.pv-title span{font-size:10px;letter-spacing:.22em;text-transform:uppercase;opacity:.55}
+.pv-panel{position:absolute;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));max-width:440px;padding:12px 14px;display:flex;flex-direction:column;gap:9px;background:linear-gradient(180deg,rgba(11,16,32,.55),rgba(5,6,9,.78));border:1px solid rgba(217,168,78,.22);border-radius:14px;backdrop-filter:blur(8px)}
+.pv-row{display:flex;flex-wrap:wrap;gap:6px}
+.pv button,.pv select{font:500 11px/1 'Inter Variable',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f3e7d5;background:rgba(255,233,186,.06);border:1px solid rgba(217,168,78,.3);border-radius:999px;padding:9px 12px;cursor:pointer;min-height:34px}
+.pv button:hover{background:rgba(244,200,117,.16)} .pv button.on{background:#d9a84e;color:#050609;border-color:#d9a84e}
+.pv button:focus-visible,.pv select:focus-visible,.pv input:focus-visible{outline:2px solid #ffe9ba;outline-offset:2px}
+.pv label{display:grid;grid-template-columns:52px 1fr;align-items:center;font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.pv input[type=range]{accent-color:#d9a84e;width:100%}
+.pv-stats{font:11px/1.3 ui-monospace,monospace;opacity:.6}
+.pv-toggle{position:absolute;top:max(14px,env(safe-area-inset-top));right:16px;z-index:2}.pv-panel[hidden]{display:none}
